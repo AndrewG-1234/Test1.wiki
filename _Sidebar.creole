@@ -1,7 +1,8 @@
 * Scripts
-[Page2](https://github.com/AndrewG-1234/Test1/wiki/PAge2)
+[[https://github.com/AndrewG-1234/Test1/wiki/PAge2|Page2]]
 
-* HowTO
-[Page2](https://github.com/AndrewG-1234/Test1/wiki/PAge3)
+
+* HowTo
+[[https://github.com/AndrewG-1234/Test1/wiki/PAge2|Page3]]
 
 
